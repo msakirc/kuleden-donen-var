@@ -7,7 +7,7 @@ name = "kuleden-donen-var"
 version = "0.1.0"
 description = "Cloud LLM capacity tracker: RPM/TPM reservations, rate-limit header parsing, adaptive backoff after 429s."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["rate-limiting", "llm", "api-quota", "cloud", "litellm", "kutai"]
 classifiers = [
